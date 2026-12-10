@@ -84,14 +84,11 @@
 
 ---
 
-### GitHub Overview
+### Problem Solving & Coursework Labs
 
-<div align="center">
-
-![Akash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akash-C17&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-C17&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
+- **DSA & Competitive Programming:** [LeetCode Practice](https://github.com/Akash-C17/leetcode_practice) · [CodeChef Practice](https://github.com/Akash-C17/codechef_practice) · [C Programming Practice (43 problems)](https://github.com/Akash-C17/c-programming-practice)
+- **ML & Data Science Labs:** [AODS Implementations](https://github.com/Akash-C17/AODS-) *(Gradient Descent, K-Means Clustering, Gaussian Naive Bayes, Semi-Supervised Self-Training)*
+- **UI Experiments:** [3D Interactive Resume Experiment](https://github.com/Akash-C17/three.js_experiment-) · [LeetFoundation Landing Page](https://akash-c17.github.io/public_landing_page/)
 
 ---
 
