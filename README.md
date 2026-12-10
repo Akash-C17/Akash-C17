@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Akash 👋
+# C Akash
 
 ### B.Tech Artificial Intelligence & Data Science · Full-Stack & ML Developer
 
@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akashcdaeng-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akashcdaeng)
 [![Email](https://img.shields.io/badge/Email-cakashpvt%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cakashpvt@gmail.com)
 
-📍 Tamil Nadu, India · 🎓 Takshashila University (2023–2027) · 🏆 President, AI & DS Association
+Tamil Nadu, India · Takshashila University (2023–2027) · President, AI & DS Association
 
 </div>
 
@@ -16,10 +16,10 @@
 
 ### About Me
 
-- 🎓 **B.Tech in Artificial Intelligence & Data Science** at **Takshashila University**, Tindivanam, Tamil Nadu (`CGPA: 7.85/10`).
-- 💻 Focused on **full-stack web engineering**, **REST APIs**, **SQL/NoSQL data modeling**, **applied Machine Learning**, and **Explainable AI (XAI)**.
-- 🏛️ **Leadership:** Serving as **President, AI & Data Science Association**; **Organizer** for *Auristra 2026 National Level Hackathon & Symposium* and *TU 24-Hour Hackathon*; **Lead Coordinator** for *Smart India Hackathon (SIH)*.
-- ⚡ **Hackathons:** *Smart India Hackathon (SIH) 2025*, *DATAthon at SRM (ML)*, *XEclave 24-Hour Hackathon (Xebia)*, *National Level 24-Hour Hackathon (SMVEC)*, and *Pravesha 2025*.
+- **Education:** **B.Tech in Artificial Intelligence & Data Science** at **Takshashila University**, Tindivanam, Tamil Nadu (`CGPA: 7.85/10`).
+- **Engineering Focus:** **Full-stack web engineering**, **REST APIs**, **SQL/NoSQL data modeling**, **applied Machine Learning**, and **Explainable AI (XAI)**.
+- **Leadership:** Serving as **President, AI & Data Science Association**; **Organizer** for *Auristra 2026 National Level Hackathon & Symposium* and *TU 24-Hour Hackathon*; **Lead Coordinator** for *Smart India Hackathon (SIH)*.
+- **Hackathons:** *Smart India Hackathon (SIH) 2025*, *DATAthon at SRM (ML)*, *XEclave 24-Hour Hackathon (Xebia)*, *National Level 24-Hour Hackathon (SMVEC)*, and *Pravesha 2025*.
 
 ---
 
